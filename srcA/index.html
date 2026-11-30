@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Portafolio Web</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            padding: 35px 15px;
+            text-align: center;
+        }
+
+        .navbar {
+            background-color: #24476b;
+        }
+
+        .navbar a {
+            color: white !important;
+        }
+
+        .seccion {
+            padding: 35px 0;
+        }
+
+        .card {
+            height: 100%;
+            border: none;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background-color: #24476b;
+            color: white;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO INSTITUCIONAL -->
+    <header>
+        <h1>Mi Portafolio Web</h1>
+        <h4>Ingeniería Informática</h4>
+
+        <p class="mb-1">
+            Instituto Tecnológico Superior de San Andrés Tuxtla
+        </p>
+
+        <p class="mb-1">
+            Asignatura: Desarrollo de Aplicaciones Web
+        </p>
+
+        <p class="mb-1">
+            Alumna: Wendy Ellen Cruz Zacarías
+        </p>
+
+        <p class="mb-0">
+            Fecha: Noviembre de 2026
+        </p>
+    </header>
+
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Portafolio
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#html">HTML</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#css">CSS</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#javascript">JavaScript</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#bootstrap">Bootstrap</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container">
+
+        <div class="text-center mt-5">
+            <h2>Catálogo de prácticas</h2>
+
+            <p>
+                Bienvenido a mi portafolio web. En este espacio
+                se encuentran organizadas las prácticas realizadas
+                durante la asignatura.
+            </p>
+        </div>
+
+
+        <!-- HTML -->
+        <section id="html" class="seccion">
+
+            <h2 class="mb-4">Prácticas de HTML</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Página 1</div>
+                        <div class="card-body">
+                            <p>Primera práctica de estructura HTML.</p>
+                            <a href="html/pagina1.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Página 2</div>
+                        <div class="card-body">
+                            <p>Segunda práctica de HTML.</p>
+                            <a href="html/pagina2.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Página 3</div>
+                        <div class="card-body">
+                            <p>Tercera práctica de HTML.</p>
+                            <a href="html/pagina3.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Página 4</div>
+                        <div class="card-body">
+                            <p>Cuarta práctica de HTML.</p>
+                            <a href="html/pagina4.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Tablas</div>
+                        <div class="card-body">
+                            <p>Práctica de tablas HTML.</p>
+                            <a href="html/pagina5tab.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Tablas 2</div>
+                        <div class="card-body">
+                            <p>Segunda práctica de tablas.</p>
+                            <a href="html/pagina5tab2.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Formularios</div>
+                        <div class="card-body">
+                            <p>Práctica de formularios.</p>
+                            <a href="html/pagina6form.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Formularios 2</div>
+                        <div class="card-body">
+                            <p>Prueba de formularios.</p>
+                            <a href="html/pagina6formPrueba.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">HTML - Inputs</div>
+                        <div class="card-body">
+                            <p>Elementos de entrada de datos.</p>
+                            <a href="html/pagina6Input.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CSS -->
+        <section id="css" class="seccion">
+
+            <h2 class="mb-4">Prácticas de CSS</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header">CSS - Hoja de estilos</div>
+                        <div class="card-body">
+                            <p>Archivo principal de estilos CSS.</p>
+                            <a href="css/index.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- JAVASCRIPT -->
+        <section id="javascript" class="seccion">
+
+            <h2 class="mb-4">Prácticas de JavaScript</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 1</div>
+                        <div class="card-body">
+                            <p>Primera práctica de JavaScript.</p>
+                            <a href="js/js1.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 2</div>
+                        <div class="card-body">
+                            <p>Segunda práctica de JavaScript.</p>
+                            <a href="js/js2.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 3</div>
+                        <div class="card-body">
+                            <p>Tercera práctica de JavaScript.</p>
+                            <a href="js/js3.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 4</div>
+                        <div class="card-body">
+                            <p>Cuarta práctica de JavaScript.</p>
+                            <a href="js/js4.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 5</div>
+                        <div class="card-body">
+                            <p>Quinta práctica de JavaScript.</p>
+                            <a href="js/js5.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 6</div>
+                        <div class="card-body">
+                            <p>Sexta práctica de JavaScript.</p>
+                            <a href="js/js6.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 7</div>
+                        <div class="card-body">
+                            <p>Séptima práctica de JavaScript.</p>
+                            <a href="js/js7.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <div class="card-header">JavaScript 8</div>
+                        <div class="card-body">
+                            <p>Octava práctica de JavaScript.</p>
+                            <a href="js/js8.html" target="_blank" class="btn btn-primary">Abrir práctica</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- BOOTSTRAP -->
+        <section id="bootstrap" class="seccion">
+
+            <h2 class="mb-4">Proyecto Bootstrap</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-header">Parte 1</div>
+                        <div class="card-body">
+                            <p>Primera parte del proyecto Bootstrap.</p>
+                            <a href="web-bootstrap/parte1.html" target="_blank" class="btn btn-primary">Abrir proyecto</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-header">Parte 2</div>
+                        <div class="card-body">
+                            <p>Segunda parte del proyecto Bootstrap.</p>
+                            <a href="web-bootstrap/parte2.html" target="_blank" class="btn btn-primary">Abrir proyecto</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-header">Parte 3</div>
+                        <div class="card-body">
+                            <p>Tercera parte del proyecto Bootstrap.</p>
+                            <a href="web-bootstrap/parte3.html" target="_blank" class="btn btn-primary">Abrir proyecto</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-header">Parte 4</div>
+                        <div class="card-body">
+                            <p>Cuarta parte del proyecto Bootstrap.</p>
+                            <a href="web-bootstrap/parte4.html" target="_blank" class="btn btn-primary">Abrir proyecto</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-header">Parte 5</div>
+                        <div class="card-body">
+                            <p>Quinta parte del proyecto Bootstrap.</p>
+                            <a href="web-bootstrap/parte5.html" target="_blank" class="btn btn-primary">Abrir proyecto</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p class="mb-0">
+            Mi Portafolio Web | Desarrollo de Aplicaciones Web
+        </p>
+
+        <p class="mb-0">
+            Ingeniería Informática
+        </p>
+    </footer>
+
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>

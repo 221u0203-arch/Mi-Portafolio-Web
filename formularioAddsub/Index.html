@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario opcion suma y resta</title>
+</head>
+<body>
+    <form action="calculo.php" method="post">
+        <div>
+            <label for="number1">Escribe el primer valor</label>
+            <input type="number" name="number1" id="number1" placeholder="12" required>
+            <br>
+            <label for="number2">Escribe el valor del segundo numero</label>
+            <input type="number" name="number2" id="number2" placeholder="12" required>
+        </div>
+        <div>
+            <input type="radio" name="operacion" value="sumar">Suma
+            <br>
+            <input type="radio" name="operacion" value="restar">Resta
+            <br>
+            <button type="submit">Calcular</button>
+        </div>
+    </form>
+</body>
+</html>
